@@ -5,6 +5,13 @@
 Polaris lives in your menu bar: system stats, fans, sound and cleanup in the **stat panel**, and your agenda, Lock In
 timer, notes and clipboard history in the **island panel** that drops out of the notch (or, on Macs without one, from the menu bar).
 
+> **Warning: macOS will block Polaris until you allow it.** Polaris is signed with its own certificate, not an Apple
+> Developer ID, and Apple hasn't notarized it, so macOS doesn't recognize its developer. If you download the `.dmg` from
+> [Releases](https://github.com/xhakyu/polaris/releases) in your browser, macOS will say Polaris can't be opened. Dismiss
+> that message, then open **System Settings › Privacy & Security**, scroll to the **Security** section, click
+> **Open Anyway** next to Polaris, and confirm with your password. You only need to do this the first time you install.
+> The Terminal installer below doesn't trigger this.
+
 ![A short tour of Polaris: the island panel, the stat panel and Clean](https://github.com/xhakyu/polaris/releases/latest/download/demo.gif)
 
 Watch it in full quality: [Polaris-demo.mp4](https://github.com/xhakyu/polaris/releases/latest/download/Polaris-demo.mp4).
@@ -38,8 +45,7 @@ curl -fsSL https://raw.githubusercontent.com/xhakyu/polaris/main/install.sh | ba
 
 The installer downloads the latest Polaris, checks it against its published checksum, puts it in Applications and
 opens it. Or download the `.dmg` from [Releases](https://github.com/xhakyu/polaris/releases) and drag
-Polaris into Applications. macOS may ask you to allow it the first time: System Settings › Privacy & Security ›
-Open Anyway.
+Polaris into Applications, then allow it as described in the warning above.
 
 **Needs:** a Mac with Apple silicon and macOS 14 or later.
 
