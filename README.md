@@ -43,8 +43,8 @@ one menu bar icon, so fixing a slow Mac and getting to your next meeting are eac
 ### Made for the moments you actually need it
 
 - **The page you're reading starts to stutter.** Click the stat panel. It says *Under heavy load*, the CPU dial is
-  pinned, and the Memory row lists which apps are using the most (usually the browser with 18 tabs). Free up memory
-  right there, without digging through Activity Monitor or typing into Terminal.
+  pinned, and the CPU, Memory and GPU rows each list the apps using the most (usually the browser with 18 tabs). Free
+  up memory right there, without digging through Activity Monitor or typing into Terminal.
 - **Your disk is nearly full.** Clean finds caches, logs, the Trash and what deleted apps left behind, shows what each
   one takes up, and deletes only what you tick. Delete an app later and Polaris notices, then opens Clean with its
   leftovers ready to go.
@@ -76,10 +76,10 @@ further with each of them.
 
 - **Two panels, one icon.** Your Mac in the stat panel and your day in the island panel, both one click (or one
   hover over the notch) from wherever you are.
-- **Free where it counts.** The System and Sound tabs are free for good. Everything else is $19.99 once: no
-  subscription, account, ads or analytics.
-- **Light and native.** Polaris is a 5 MB native app, the System tab stays easy on the CPU while it's open, and
-  updates install themselves.
+- **Free where it counts.** The System and Sound tabs are free for good. Everything else is $19.99 once, or $9.99
+  during the holiday sale until January 2: no subscription, account, ads or analytics.
+- **Light and native.** Polaris is a 5 MB native app with a light and a dark look, following macOS or your choice. The
+  System tab stays easy on the CPU while it's open, and updates install themselves.
 - **Your data stays here.** Events stay in Calendar, tasks in Reminders and notes in Notes. Clipboard history never
   leaves this Mac.
 
@@ -133,7 +133,7 @@ The stat panel's System and Sound tabs are always free. Start the 7-day free tri
 (once per Mac), and a license key unlocks everything for good.
 
 **[Buy Polaris: $19.99, once](https://polaris-license.polaris-app.workers.dev/buy)**, or click Buy Polaris in the
-app. Checkout is by Stripe; your license key shows on the page after paying. Enter it in Polaris › Settings ›
+app. During the holiday sale, until January 2, it's $9.99. Checkout is by Stripe; your license key shows on the page after paying. Enter it in Polaris › Settings ›
 License.
 
 A key works on one Mac at a time: to move it, deactivate it in Settings › License on the old Mac first. Keep your
