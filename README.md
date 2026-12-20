@@ -3,7 +3,7 @@
 ![Polaris: your Mac's vitals, sound and focus, one click from the menu bar](https://github.com/xhakyu/polaris/releases/latest/download/hero.png)
 
 Polaris lives in your menu bar: system stats, fans, sound and cleanup in the **stat panel**, and your agenda, Lock In
-timer, notes and clipboard history in the **island panel** that drops out of the notch (or, on Macs without one, from the menu bar).
+timer, notes and clipboard history in the **island panel**.
 
 > **Warning: macOS will block Polaris until you allow it.** Polaris is signed with its own certificate, not an Apple
 > Developer ID, and Apple hasn't notarized it, so macOS doesn't recognize its developer. If you download the `.dmg` from
@@ -18,7 +18,7 @@ Watch it in full quality: [Polaris-demo.mp4](https://github.com/xhakyu/polaris/r
 
 ![The stat panel: live system stats, per-app sound and fan curves](https://github.com/xhakyu/polaris/releases/latest/download/stat-panel.png)
 
-![The island panel: agenda, tasks and a Lock In timer from the notch](https://github.com/xhakyu/polaris/releases/latest/download/island-panel.png)
+![The island panel: agenda, tasks and a Lock In timer](https://github.com/xhakyu/polaris/releases/latest/download/island-panel.png)
 
 ![Clean: find caches, logs and leftovers, then watch the Polaris star sweep them away](https://github.com/xhakyu/polaris/releases/latest/download/clean.png)
 
@@ -51,7 +51,7 @@ one menu bar icon, so fixing a slow Mac and getting to your next meeting are eac
 - **A call on your headset, music on the speakers.** The Sound tab sets each app's volume and where it plays.
 - **Your MacBook roars through a video export.** Pick a fan curve, or draw your own, to keep it cooler or quieter.
 - **A meeting in 37 minutes.** The glance in the menu bar shows what's next, and in the morning it starts with the
-  reminders that are overdue or due today. Open the island from the notch to see your agenda and tasks; tick a task
+  reminders that are overdue or due today. Open the island panel to see your agenda and tasks; tick a task
   there and it's done in Reminders too.
 - **Time to focus.** Lock In runs focus sessions with breaks and counts how long you've stayed locked in. The countdown
   sits in the menu bar, so you never have to open anything to check it.
@@ -74,8 +74,8 @@ further with each of them.
 
 ### What you get
 
-- **Two panels, one icon.** Your Mac in the stat panel and your day in the island panel, both one click (or one
-  hover over the notch) from wherever you are.
+- **Two panels, one icon.** Your Mac in the stat panel and your day in the island panel, both one click from wherever
+  you are.
 - **Free where it counts.** The System and Sound tabs are free for good. Everything else is $19.99 once, or $9.99
   during the holiday sale until January 2: no subscription, account, ads or analytics.
 - **Light and native.** Polaris is a 5 MB native app with a light and a dark look, following macOS or your choice. The
@@ -96,10 +96,6 @@ opens it. Or download the `.dmg` from [Releases](https://github.com/xhakyu/polar
 Polaris into Applications, then allow it as described in the warning above.
 
 **Needs:** a Mac with Apple silicon and macOS 14 or later.
-
-**Macs without a notch:** the island panel still works, it just has no notch to come out of. It drops down from the
-top center of the screen when you click the glance notice in the menu bar or the island button at the top of the stat
-panel. Polaris notices there's no notch and turns off opening it by resting the pointer at the top of the screen.
 
 ## Permissions
 
