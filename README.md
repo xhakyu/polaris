@@ -59,20 +59,18 @@ one menu bar icon, so fixing a slow Mac and getting to your next meeting are eac
 - **The link you copied an hour ago.** Clipboard keeps the text, links, images and files you copy, searchable, on this
   Mac only, and never saves passwords.
 
-### Polaris, Mole or Vorssaint?
+### What sets Polaris apart
 
-All three are good tools. The right one depends on what you want from your menu bar.
+Polaris keeps the upkeep a Mac needs and the parts of your day you keep checking in one menu bar icon, and it goes
+further with each of them.
 
-- **[Mole](https://github.com/tw93/Mole)** is a cleanup toolkit: a free, open-source command-line tool, plus a paid Mac
-  app. It's strongest at cleaning, uninstalling apps and analyzing disk space. If you want a deep disk analyzer or
-  you live in Terminal, it's a great pick. Polaris covers the upkeep a Mac needs day to day (Clean, app leftovers,
-  freeing memory, fans) in a panel you can open mid-task, and adds the half of your menu bar that Mole doesn't aim
-  at: your calendar, reminders, notes, focus timer and clipboard.
-- **[Vorssaint](https://github.com/vorssaint/vorssaint-utils)** is free and open source, and packs dozens of tools into
-  one app: window snapping, an app switcher, screenshots and screen recording, mouse tweaks and a lot more. If you
-  want one app to replace a dozen, try it. Polaris does fewer things on purpose and goes further with the ones that
-  shape a working day: tasks that sync both ways with Reminders, sticky notes that sync with Apple Notes, Lock In
-  sessions that keep score, and a glance that knows what's next. It all shares one design, and the whole app is 5 MB.
+- **Open it in the middle of something else.** Clean, leftover files from deleted apps, freeing memory and fan curves
+  are one click away. So are your agenda, tasks, notes, focus timer and clipboard.
+- **It stays in step with the apps you already use.** Tick a task and it's done in Reminders. Sticky notes sync with
+  Apple Notes. Lock In keeps a count of how long you've stayed focused, and the glance in the menu bar already knows
+  your next event, an overdue reminder, or the countdown.
+- **One design, and it stays small.** The stat panel and the island panel share the same look, and the whole app is
+  5 MB. No subscription, account, ads or analytics.
 
 ### What you get
 
