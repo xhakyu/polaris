@@ -35,6 +35,56 @@ delete an app, Polaris finds the files it left behind and opens Clean with them 
 
 This repository holds only the downloads and the installer. Polaris's source is not public.
 
+## Why Polaris
+
+Most Mac utilities do one of two jobs: they look after your Mac, or they look after your day. Polaris does both from
+one menu bar icon, so fixing a slow Mac and getting to your next meeting are each a click away.
+
+### Made for the moments you actually need it
+
+- **The page you're reading starts to stutter.** Click the stat panel. It says *Under heavy load*, the CPU dial is
+  pinned, and the Memory row lists which apps are using the most (usually the browser with 18 tabs). Free up memory
+  right there, without digging through Activity Monitor or typing into Terminal.
+- **Your disk is nearly full.** Clean finds caches, logs, the Trash and what deleted apps left behind, shows what each
+  one takes up, and deletes only what you tick. Delete an app later and Polaris notices, then opens Clean with its
+  leftovers ready to go.
+- **A call on your headset, music on the speakers.** The Sound tab sets each app's volume and where it plays.
+- **Your MacBook roars through a video export.** Pick a fan curve, or draw your own, to keep it cooler or quieter.
+- **A meeting in 37 minutes.** The glance in the menu bar shows what's next, and in the morning it starts with the
+  reminders that are overdue or due today. Open the island from the notch to see your agenda and tasks; tick a task
+  there and it's done in Reminders too.
+- **Time to focus.** Lock In runs focus sessions with breaks and counts how long you've stayed locked in. The countdown
+  sits in the menu bar, so you never have to open anything to check it.
+- **An idea in the middle of a meeting.** Sticky notes with checklists, stacks and pins, synced with Apple Notes.
+- **The link you copied an hour ago.** Clipboard keeps the text, links, images and files you copy, searchable, on this
+  Mac only, and never saves passwords.
+
+### Polaris, Mole or Vorssaint?
+
+All three are good tools. The right one depends on what you want from your menu bar.
+
+- **[Mole](https://github.com/tw93/Mole)** is a cleanup toolkit: a free, open-source command-line tool, plus a paid Mac
+  app. It's strongest at cleaning, uninstalling apps and analyzing disk space. If you want a deep disk analyzer or
+  you live in Terminal, it's a great pick. Polaris covers the upkeep a Mac needs day to day (Clean, app leftovers,
+  freeing memory, fans) in a panel you can open mid-task, and adds the half of your menu bar that Mole doesn't aim
+  at: your calendar, reminders, notes, focus timer and clipboard.
+- **[Vorssaint](https://github.com/vorssaint/vorssaint-utils)** is free and open source, and packs dozens of tools into
+  one app: window snapping, an app switcher, screenshots and screen recording, mouse tweaks and a lot more. If you
+  want one app to replace a dozen, try it. Polaris does fewer things on purpose and goes further with the ones that
+  shape a working day: tasks that sync both ways with Reminders, sticky notes that sync with Apple Notes, Lock In
+  sessions that keep score, and a glance that knows what's next. It all shares one design, and the whole app is 5 MB.
+
+### What you get
+
+- **Two panels, one icon.** Your Mac in the stat panel and your day in the island panel, both one click (or one
+  hover over the notch) from wherever you are.
+- **Free where it counts.** The System and Sound tabs are free for good. Everything else is $19.99 once: no
+  subscription, account, ads or analytics.
+- **Light and native.** Polaris is a 5 MB native app, the System tab stays easy on the CPU while it's open, and
+  updates install themselves.
+- **Your data stays here.** Events stay in Calendar, tasks in Reminders and notes in Notes. Clipboard history never
+  leaves this Mac.
+
 ## Install
 
 In Terminal:
