@@ -3,7 +3,8 @@
 ![Polaris: your Mac's vitals, sound and focus, one click from the menu bar](https://github.com/xhakyu/polaris/releases/latest/download/hero.png)
 
 Polaris lives in your menu bar: system stats, fans, sound and cleanup in the **stat panel**, and your agenda, Lock In
-timer, notes and clipboard history in the **island panel**.
+timer, notes and clipboard history in the **island panel**. A **dashboard** has a page for every part of your Mac, and
+ten **widgets** put it all on your desktop.
 
 > **Warning: macOS will block Polaris until you allow it.** Polaris is signed with its own certificate, not an Apple
 > Developer ID, and Apple hasn't notarized it, so macOS doesn't recognize its developer. If you download the `.dmg` from
@@ -14,17 +15,29 @@ timer, notes and clipboard history in the **island panel**.
 
 ![A short tour of Polaris: the island panel, the stat panel and Clean](https://github.com/xhakyu/polaris/releases/latest/download/demo.gif)
 
-Watch it in full quality: [Polaris-demo.mp4](https://github.com/xhakyu/polaris/releases/latest/download/Polaris-demo.mp4).
+Two short films: [a page that won't load](https://github.com/xhakyu/polaris/releases/latest/download/Polaris-slow-mac.mp4) and [a day with the island panel](https://github.com/xhakyu/polaris/releases/latest/download/Polaris-island.mp4).
 
-![The stat panel: live system stats, per-app sound and fan curves](https://github.com/xhakyu/polaris/releases/latest/download/stat-panel.png)
+![The stat panel: system stats, a volume for every app and fan curves](https://github.com/xhakyu/polaris/releases/latest/download/stat-panel.png)
 
-![The island panel: agenda, tasks and a Lock In timer](https://github.com/xhakyu/polaris/releases/latest/download/island-panel.png)
+![Memory in the stat panel: the apps using the most, memory freed, and every process](https://github.com/xhakyu/polaris/releases/latest/download/slow-mac.png)
 
-![Clean: find caches, logs and leftovers, then watch the Polaris star sweep them away](https://github.com/xhakyu/polaris/releases/latest/download/clean.png)
+![Clean: pick what to delete, then watch the Polaris star sweep it away](https://github.com/xhakyu/polaris/releases/latest/download/clean.png)
 
-![Sticky notes: checklists, stacks and pins, synced with Apple Notes](https://github.com/xhakyu/polaris/releases/latest/download/notes.png)
+![The dashboard: every part of your Mac on one page](https://github.com/xhakyu/polaris/releases/latest/download/dashboard.png)
 
-![Clipboard: everything you copy, from text and links to images and files, a click away](https://github.com/xhakyu/polaris/releases/latest/download/clipboard.png)
+![The disk map: every folder by size](https://github.com/xhakyu/polaris/releases/latest/download/disk-map.png)
+
+![Dashboard pages for sensors and fans, network, battery and processes](https://github.com/xhakyu/polaris/releases/latest/download/dashboard-pages.png)
+
+![Ten desktop widgets, from your agenda to Clean Up](https://github.com/xhakyu/polaris/releases/latest/download/widgets.png)
+
+![The island panel: your calendar by week or month, and your tasks](https://github.com/xhakyu/polaris/releases/latest/download/island-panel.png)
+
+![Lock In: a focus timer that plans your breaks](https://github.com/xhakyu/polaris/releases/latest/download/lock-in.png)
+
+![Sticky notes: checklists, colors and stacks, synced with Apple Notes](https://github.com/xhakyu/polaris/releases/latest/download/notes.png)
+
+![Clipboard: everything you copy, a click away](https://github.com/xhakyu/polaris/releases/latest/download/clipboard.png)
 
 ![The glance: your next event, task or Lock In timer, right in the menu bar](https://github.com/xhakyu/polaris/releases/latest/download/glance.png)
 
@@ -56,6 +69,10 @@ one menu bar icon, so fixing a slow Mac and getting to your next meeting are eac
 - **Time to focus.** Lock In runs focus sessions with breaks and counts how long you've stayed locked in. The countdown
   sits in the menu bar, so you never have to open anything to check it.
 - **An idea in the middle of a meeting.** Sticky notes with checklists, stacks and pins, synced with Apple Notes.
+- **No idea where the space went.** The dashboard maps your whole disk by size, next to pages for the CPU, GPU, memory,
+  battery, network, and sensors and fans.
+- **You'd rather not open anything.** Ten desktop widgets show your vitals, agenda and month, and let you tick off a
+  task, start a Lock In, set the fans or clean up on the spot.
 - **The link you copied an hour ago.** Clipboard keeps the text, links, images and files you copy, searchable, on this
   Mac only, and never saves passwords.
 
@@ -74,7 +91,7 @@ further with each of them.
 ### What you get
 
 - **Two panels, one icon.** Your Mac in the stat panel and your day in the island panel, both one click from wherever
-  you are.
+  you are, with a dashboard and desktop widgets for when you want more.
 - **Free where it counts.** The System and Sound tabs are free for good. Everything else is $19.99 once, or $9.99
   during the holiday sale until January 2: no subscription, account, ads or analytics.
 - **Light and native.** Polaris is a native app with a light and a dark look, following macOS or your choice. The
@@ -100,7 +117,7 @@ Polaris into Applications, then allow it as described in the warning above.
 
 Polaris asks for these in the welcome tour or when you first use the feature that needs them. You can skip any of
 them: Polaris works without them, and a feature you don't allow just stays off. You can see them all in
-Polaris › Settings › Permissions, and change them any time in System Settings › Privacy & Security.
+Polaris › Settings › Privacy, and change them any time in System Settings › Privacy & Security.
 
 | Permission | What it's for | What Polaris does with it |
 |---|---|---|
