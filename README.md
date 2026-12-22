@@ -69,8 +69,7 @@ further with each of them.
 - **It stays in step with the apps you already use.** Tick a task and it's done in Reminders. Sticky notes sync with
   Apple Notes. Lock In keeps a count of how long you've stayed focused, and the glance in the menu bar already knows
   your next event, an overdue reminder, or the countdown.
-- **One design, and it stays small.** The stat panel and the island panel share the same look, and the whole app is
-  11 MB. No subscription, account, ads or analytics.
+- **One design.** The stat panel and the island panel share the same look. No subscription, account, ads or analytics.
 
 ### What you get
 
@@ -78,7 +77,7 @@ further with each of them.
   you are.
 - **Free where it counts.** The System and Sound tabs are free for good. Everything else is $19.99 once, or $9.99
   during the holiday sale until January 2: no subscription, account, ads or analytics.
-- **Light and native.** Polaris is an 11 MB native app with a light and a dark look, following macOS or your choice. The
+- **Light and native.** Polaris is a native app with a light and a dark look, following macOS or your choice. The
   System tab stays easy on the CPU while it's open, and updates install themselves.
 - **Your data stays here.** Events stay in Calendar, tasks in Reminders and notes in Notes. Clipboard history never
   leaves this Mac.
