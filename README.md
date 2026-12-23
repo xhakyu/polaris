@@ -41,7 +41,7 @@ Two short films: [a page that won't load](https://github.com/xhakyu/polaris/rele
 
 ![The glance: your next event, task or Lock In timer, right in the menu bar](https://github.com/xhakyu/polaris/releases/latest/download/glance.png)
 
-![A 7-day free trial, then buy once and keep it](https://github.com/xhakyu/polaris/releases/latest/download/welcome.png)
+![A 3-day free trial, then buy once and keep it](https://github.com/xhakyu/polaris/releases/latest/download/welcome.png)
 
 Polaris keeps itself up to date: when a new version is out, Update installs it and restarts Polaris. And when you
 delete an app, Polaris finds the files it left behind and opens Clean with them ready to delete.
@@ -141,7 +141,7 @@ Polaris has no accounts, ads or analytics, and doesn't send your events, reminde
 
 ## Free trial and license
 
-The stat panel's System and Sound tabs are always free. Start the 7-day free trial in the app whenever you're ready
+The stat panel's System and Sound tabs are always free. Start the 3-day free trial in the app whenever you're ready
 (once per Mac), and a license key unlocks everything for good.
 
 **[Buy Polaris: $19.99, once](https://polaris-license.polaris-app.workers.dev/buy)**, or click Buy Polaris in the
