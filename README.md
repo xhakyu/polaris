@@ -3,7 +3,7 @@
 ![Polaris: your Mac's vitals, sound and focus, one click from the menu bar](https://github.com/xhakyu/polaris/releases/latest/download/hero.png)
 
 Polaris lives in your menu bar: system stats, fans, sound and cleanup in the **stat panel**, and your agenda, Lock In
-timer, notes and clipboard history in the **island panel**. A **dashboard** has a page for every part of your Mac, and
+timer, notes, clipboard history and a place to put files down in the **island panel**. A **dashboard** has a page for every part of your Mac, and
 ten **widgets** put it all on your desktop.
 
 > **Warning: macOS will block Polaris until you allow it.** Polaris is signed with its own certificate, not an Apple
@@ -43,7 +43,7 @@ Two short films: [a page that won't load](https://github.com/xhakyu/polaris/rele
 
 ![A 3-day free trial, then buy once and keep it](https://github.com/xhakyu/polaris/releases/latest/download/welcome.png)
 
-Polaris keeps itself up to date: when a new version is out, Update installs it and restarts Polaris. And when you
+Polaris keeps itself up to date: when a new version is out, Update installs it, restarts Polaris and shows you what's new. And when you
 delete an app, Polaris finds the files it left behind and opens Clean with them ready to delete.
 
 This repository holds only the downloads and the installer. Polaris's source is not public.
@@ -73,6 +73,8 @@ one menu bar icon, so fixing a slow Mac and getting to your next meeting are eac
   battery, network, and sensors and fans.
 - **You'd rather not open anything.** Ten desktop widgets show your vitals, agenda and month, and let you tick off a
   task, start a Lock In, set the fans or clean up on the spot.
+- **A file on its way to another folder.** Drag it to the notch and let go: a black hole opens and Hold Me keeps it. Open
+  the folder you want, then drag it out again. The file stays where it was until you do.
 - **The link you copied an hour ago.** Clipboard keeps the text, links, images and files you copy, searchable, on this
   Mac only, and never saves passwords.
 
@@ -82,7 +84,7 @@ Polaris keeps the upkeep a Mac needs and the parts of your day you keep checking
 further with each of them.
 
 - **Open it in the middle of something else.** Clean, leftover files from deleted apps, freeing memory and fan curves
-  are one click away. So are your agenda, tasks, notes, focus timer and clipboard.
+  are one click away. So are your agenda, tasks, notes, focus timer, clipboard and the files you put down.
 - **It stays in step with the apps you already use.** Tick a task and it's done in Reminders. Sticky notes sync with
   Apple Notes. Lock In keeps a count of how long you've stayed focused, and the glance in the menu bar already knows
   your next event, an overdue reminder, or the countdown.
@@ -131,7 +133,7 @@ Polaris › Settings › Privacy, and change them any time in System Settings �
 | **Notifications** | Updates | Tells you when a new version is ready. |
 
 **Clipboard** needs no permission. It keeps what you copy on this Mac only, in Polaris's own folder, and deletes it
-after the time you pick in Settings › Island › Clipboard (24 hours unless you change it). Passwords and other items
+after the time you pick in Settings › Island › Clipboard (24 hours unless you change it), or keeps it until you clear it. Passwords and other items
 that password managers mark as private are never saved. Clear empties it at any time.
 
 **Network:** Polaris checks GitHub for new versions. It talks to its license server when you start the trial or
