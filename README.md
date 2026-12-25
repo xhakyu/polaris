@@ -58,7 +58,7 @@ one menu bar icon, so fixing a slow Mac and getting to your next meeting are eac
 - **The page you're reading starts to stutter.** Click the stat panel. It says *Under heavy load*, the CPU dial is
   pinned, and the CPU, Memory and GPU rows each list the apps using the most (usually the browser with 18 tabs). Free
   up memory right there, without digging through Activity Monitor or typing into Terminal.
-- **Your disk is nearly full.** Clean finds caches, logs, build folders, the Trash and what deleted apps left behind, shows what each
+- **Your disk is nearly full.** Clean finds caches, logs, the Trash and what deleted apps left behind, shows what each
   one takes up, and deletes only what you tick. Delete an app later and Polaris notices, then opens Clean with its
   leftovers ready to go.
 - **A call on your headset, music on the speakers.** The Sound tab sets each app's volume and where it plays.
@@ -128,7 +128,7 @@ Polaris › Settings › Privacy, and change them any time in System Settings �
 | **Automation › Notes** and the **Polaris Notes Markdown** shortcut | Syncing sticky notes to Apple Notes (optional) | Creates and edits the notes you sync, in a Polaris folder. Your other notes are left alone. The shortcut can be read in Shortcuts. |
 | **System Audio Recording** | Per-app volume and speakers in the Sound tab | Changes each app's volume and output. Nothing is recorded or saved; this is just what macOS calls the permission. |
 | **Administrator password** for the fan helper | Setting fan speeds | Installs a small helper once. It drives the fans only while Polaris runs; otherwise they're back to macOS. Uninstalling Polaris removes it. |
-| **Full Disk Access** | Clean, for the Trash, other apps' data folders, and projects on your Desktop and in Documents | Lets Clean look in folders macOS otherwise hides, and delete only what you pick. Without it, Clean still finds caches and logs. |
+| **Full Disk Access** | Clean, for the Trash, other apps' caches and removed apps' leftovers | Lets Clean look in folders macOS otherwise hides, and delete only what you pick. Without it, Clean still finds caches and logs. |
 | **Administrator password** for Free up memory | Free up memory in the System tab | macOS asks each time it runs. Polaris never sees or stores the password. |
 | **Notifications** | Updates | Tells you when a new version is ready. |
 
