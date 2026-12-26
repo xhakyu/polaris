@@ -2,6 +2,9 @@
 
 ![Polaris: your Mac's vitals, sound and focus, one click from the menu bar](https://github.com/xhakyu/polaris/releases/latest/download/hero.png)
 
+**Polaris is a free Mac app. No account, no card, no ads.** [Download it](https://trypolaris.dev/download) or see it at
+[trypolaris.dev](https://trypolaris.dev).
+
 Polaris lives in your menu bar: system stats, fans, sound and cleanup in the **stat panel**, and your agenda, Lock In
 timer, notes, clipboard history and a place to put files down in the **island panel**. A **dashboard** has a page for every part of your Mac, and
 ten **widgets** put it all on your desktop.
@@ -41,7 +44,7 @@ Two short films: [a page that won't load](https://github.com/xhakyu/polaris/rele
 
 ![The glance: your next event, task or Lock In timer, right in the menu bar](https://github.com/xhakyu/polaris/releases/latest/download/glance.png)
 
-![A 3-day free trial, then buy once and keep it](https://github.com/xhakyu/polaris/releases/latest/download/welcome.png)
+![Polaris is free to use, with Pro if you want more](https://github.com/xhakyu/polaris/releases/latest/download/welcome.png)
 
 Polaris keeps itself up to date: when a new version is out, Update installs it, restarts Polaris and shows you what's new. And when you
 delete an app, Polaris finds the files it left behind and opens Clean with them ready to delete.
@@ -83,7 +86,7 @@ one menu bar icon, so fixing a slow Mac and getting to your next meeting are eac
 Polaris keeps the upkeep a Mac needs and the parts of your day you keep checking in one menu bar icon, and it goes
 further with each of them.
 
-- **Open it in the middle of something else.** Clean, leftover files from deleted apps, freeing memory and fan curves
+- **Open it in the middle of something else.** Freeing memory, cleaning up and fan curves
   are one click away. So are your agenda, tasks, notes, focus timer, clipboard and the files you put down.
 - **It stays in step with the apps you already use.** Tick a task and it's done in Reminders. Sticky notes sync with
   Apple Notes. Lock In keeps a count of how long you've stayed focused, and the glance in the menu bar already knows
@@ -94,8 +97,8 @@ further with each of them.
 
 - **Two panels, one icon.** Your Mac in the stat panel and your day in the island panel, both one click from wherever
   you are, with a dashboard and desktop widgets for when you want more.
-- **Free where it counts.** The System and Sound tabs are free for good. Everything else is $19.99 once, or $9.99
-  during the holiday sale until January 2: no subscription, account, ads or analytics.
+- **Free to use.** The island panel, system stats, sound and eight widgets cost nothing. If you want more out of Polaris,
+  [Pro](#want-more-polaris-pro) is an optional upgrade inside the app.
 - **Light and native.** Polaris is a native app with a light and a dark look, following macOS or your choice. The
   System tab stays easy on the CPU while it's open, and updates install themselves.
 - **Your data stays here.** Events stay in Calendar, tasks in Reminders and notes in Notes. Clipboard history never
@@ -136,21 +139,27 @@ Polaris › Settings › Privacy, and change them any time in System Settings �
 after the time you pick in Settings › Island › Clipboard (24 hours unless you change it), or keeps it until you clear it. Passwords and other items
 that password managers mark as private are never saved. Clear empties it at any time.
 
-**Network:** Polaris checks GitHub for new versions. It talks to its license server when you start the trial or
+**Network:** Polaris checks GitHub for new versions. If you use Pro, it talks to its license server when you start the trial or
 enter or deactivate a key, and once a day after that, sending only your key and an anonymous ID for this Mac (a hash,
 not its serial number). The speed test pings apple.com (or 1.1.1.1 and 8.8.8.8) and runs Apple's own `networkQuality`.
 Polaris has no accounts, ads or analytics, and doesn't send your events, reminders, notes, clipboard or files anywhere.
 
-## Free trial and license
+## Want more? Polaris Pro
 
-The stat panel's System and Sound tabs are always free. Start the 3-day free trial in the app whenever you're ready
-(once per Mac), and a license key unlocks everything for good.
+Polaris is free to use. Pro is an optional upgrade, unlocked inside the app, that adds:
 
-**[Buy Polaris: $19.99, once](https://polaris-license.polaris-app.workers.dev/buy)**, or click Buy Polaris in the
-app. During the holiday sale, until January 2, it's $9.99. Checkout is by Stripe; your license key shows on the page after paying. Enter it in Polaris › Settings ›
-License.
+- **Clean:** caches, logs, the Trash and what deleted apps left behind
+- **The dashboard:** a page for every part of your Mac, and a map of your disk
+- **Fan control:** presets, or a curve of your own
+- **Processes:** everything that's running, and a way to quit it
+- **The glance:** your next event, task or timer beside the menu bar icon
+- **The Fans and Clean Up widgets**
 
-A key works on one Mac at a time: to move it, deactivate it in Settings › License on the old Mac first. Keep your
+Try it free for 3 days, whenever you like (once per Mac). To keep it, choose Unlock Pro in the app: it's one purchase, with no
+subscription. $9.99 until January 2, then $19.99. Checkout is by Stripe, in your browser; your key shows on the page after
+paying. Enter it in Polaris › Settings › Polaris Pro.
+
+A key works on one Mac at a time: to move it, deactivate it in Settings › Polaris Pro on the old Mac first. Keep your
 key safe: a lost key, or a key left on a lost Mac, can't be recovered or freed, and purchases aren't refunded.
 
 ## Uninstall
