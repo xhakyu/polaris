@@ -47,7 +47,7 @@ Two short films: [a page that won't load](https://github.com/xhakyu/polaris/rele
 ![Polaris is free to use, with Pro if you want more](https://github.com/xhakyu/polaris/releases/latest/download/welcome.png)
 
 Polaris keeps itself up to date: when a new version is out, Update installs it, restarts Polaris and shows you what's new. And when you
-delete an app, Polaris finds the files it left behind and opens Clean with them ready to delete.
+delete an app, Polaris finds the files it left behind and opens Clean with them listed.
 
 This repository holds only the downloads and the installer. Polaris's source is not public.
 
@@ -62,8 +62,8 @@ one menu bar icon, so fixing a slow Mac and getting to your next meeting are eac
   pinned, and the CPU, Memory and GPU rows each list the apps using the most (usually the browser with 18 tabs). Free
   up memory right there, without digging through Activity Monitor or typing into Terminal.
 - **Your disk is nearly full.** Clean finds caches, logs, the Trash and what deleted apps left behind, shows what each
-  one takes up, and deletes only what you tick. Delete an app later and Polaris notices, then opens Clean with its
-  leftovers ready to go.
+  one takes up, and clears only what you tick. Folders with audio, video or project files in them stay. Delete an app
+  later and Polaris notices, then opens Clean with its leftovers listed.
 - **A call on your headset, music on the speakers.** The Sound tab sets each app's volume and where it plays.
 - **Your MacBook roars through a video export.** Pick a fan curve, or draw your own, to keep it cooler or quieter.
 - **A meeting in 37 minutes.** The glance in the menu bar shows what's next, and in the morning it starts with the
