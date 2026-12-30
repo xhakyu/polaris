@@ -1,17 +1,17 @@
 #!/bin/bash
 # Installs Polaris from its release download: the built app only, never the source. Polaris is free to use;
-# Pro is an optional upgrade in the app (Settings › Polaris Pro).
+# Pro is optional: free for 3 days, then $5.99 for a lifetime license (Settings › Polaris Pro).
 #
 #   curl -fsSL https://raw.githubusercontent.com/xhakyu/polaris/main/install.sh | bash
 #
 # POLARIS_DMG_URL and POLARIS_INSTALL_DIR override the download and the install folder (for testing).
 set -euo pipefail
 
-VERSION="1.29.2"
+VERSION="1.30.0"
 # The public, binary-only release repo. Each release: run scripts/make-dmg.sh, attach the DMG to a release tagged
 # v<version> there, and update VERSION and SHA256 here and in that repo's copy of this script.
 DMG_URL="${POLARIS_DMG_URL:-https://github.com/xhakyu/polaris/releases/download/v$VERSION/Polaris-$VERSION.dmg}"
-SHA256="352aae4e3946f140ddcc4655ef8e13f95595ddbc9fbd4d66691237f4a948cc4c"  # from scripts/make-dmg.sh
+SHA256="6a9cdcaad4c54ae03944168edabc24a3ba591f573c12c7619253567f2323c67e"  # from scripts/make-dmg.sh
 APP_DIR="${POLARIS_INSTALL_DIR:-/Applications}"
 
 say() { printf '\033[1m==>\033[0m %s\n' "$1"; }

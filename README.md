@@ -2,7 +2,8 @@
 
 ![Polaris: your Mac's vitals, sound and focus, one click from the menu bar](https://github.com/xhakyu/polaris/releases/latest/download/hero.png)
 
-**Polaris is a free Mac app. No account, no card, no ads.** [Download it](https://trypolaris.dev/download) or see it at
+**Polaris is a free Mac app. No account, no card, no ads.** Want everything? Try Pro free for 3 days, then keep it for
+$5.99: a lifetime license, updates included. [Download it](https://trypolaris.dev/download) or see it at
 [trypolaris.dev](https://trypolaris.dev).
 
 Polaris lives in your menu bar: system stats, fans, sound and cleanup in the **stat panel**, and your agenda, Lock In
@@ -74,7 +75,7 @@ one menu bar icon, so fixing a slow Mac and getting to your next meeting are eac
 - **An idea in the middle of a meeting.** Sticky notes with checklists, stacks and pins, synced with Apple Notes.
 - **No idea where the space went.** The dashboard maps your whole disk by size, next to pages for the CPU, GPU, memory,
   battery, network, and sensors and fans.
-- **You'd rather not open anything.** Ten desktop widgets show your vitals, agenda and month, and let you tick off a
+- **You'd rather not open anything.** Ten desktop widgets (part of Pro) show your vitals, agenda and month, and let you tick off a
   task, start a Lock In, set the fans or clean up on the spot.
 - **A file on its way to another folder.** Drag it to the notch and let go: a black hole opens and Hold Me keeps it. Open
   the folder you want, then drag it out again. The file stays where it was until you do.
@@ -97,8 +98,8 @@ further with each of them.
 
 - **Two panels, one icon.** Your Mac in the stat panel and your day in the island panel, both one click from wherever
   you are, with a dashboard and desktop widgets for when you want more.
-- **Free to use.** The island panel, system stats, sound and eight widgets cost nothing. If you want more out of Polaris,
-  [Pro](#want-more-polaris-pro) is an optional upgrade inside the app.
+- **Free to use.** The island panel, system stats, sound and fan speeds cost nothing, for as long as you like.
+  [Pro](#want-more-polaris-pro) adds the rest: free for 3 days, then $5.99 once.
 - **Light and native.** Polaris is a native app with a light and a dark look, following macOS or your choice. The
   System tab stays easy on the CPU while it's open, and updates install themselves.
 - **Your data stays here.** Events stay in Calendar, tasks in Reminders and notes in Notes. Clipboard history never
@@ -146,18 +147,19 @@ Polaris has no accounts, ads or analytics, and doesn't send your events, reminde
 
 ## Want more? Polaris Pro
 
-Polaris is free to use. Pro is an optional upgrade, unlocked inside the app, that adds:
+Polaris is free to use. Pro adds:
 
 - **Clean:** caches, logs, the Trash and what deleted apps left behind
 - **The dashboard:** a page for every part of your Mac, and a map of your disk
 - **Fan control:** presets, or a curve of your own
 - **Processes:** everything that's running, and a way to quit it
 - **The glance:** your next event, task or timer beside the menu bar icon
-- **The Fans and Clean Up widgets**
+- **Ten desktop widgets:** your vitals, agenda, month, Lock In, fans and Clean Up
 
-Try it free for 3 days, whenever you like (once per Mac). To keep it, choose Unlock Pro in the app: it's one purchase, with no
-subscription. $9.99 until January 2, then $19.99. Checkout is by Stripe, in your browser; your key shows on the page after
-paying. Enter it in Polaris › Settings › Polaris Pro.
+When you first open Polaris, pick the free version or 3 days of Pro (once per Mac; you can also start it later in Settings).
+After the trial, Polaris goes back to the free version. To keep Pro, choose **Purchase License**, in the stat panel or in
+Settings › Polaris Pro: **$5.99 (plus tax where it applies) for a lifetime license, updates included**, with no subscription.
+Checkout is by Stripe, in your browser; your key shows on the page after paying. Enter it in Settings › Polaris Pro.
 
 A key works on one Mac at a time: to move it, deactivate it in Settings › Polaris Pro on the old Mac first. Keep your
 key safe: a lost key, or a key left on a lost Mac, can't be recovered or freed, and purchases aren't refunded.
