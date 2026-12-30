@@ -7,11 +7,11 @@
 # POLARIS_DMG_URL and POLARIS_INSTALL_DIR override the download and the install folder (for testing).
 set -euo pipefail
 
-VERSION="1.31.0"
+VERSION="1.31.1"
 # The public, binary-only release repo. Each release: run scripts/make-dmg.sh, attach the DMG to a release tagged
 # v<version> there, and update VERSION and SHA256 here and in that repo's copy of this script.
 DMG_URL="${POLARIS_DMG_URL:-https://github.com/xhakyu/polaris/releases/download/v$VERSION/Polaris-$VERSION.dmg}"
-SHA256="bbc0149c50e4f06fb97e37443bda9a2e890f242828f61988cf94ede99b0186bb"  # from scripts/make-dmg.sh
+SHA256="4bc7e6c821f523a6b70c51654051ef5006f252eade9807104062a8fc407c865f"  # from scripts/make-dmg.sh
 APP_DIR="${POLARIS_INSTALL_DIR:-/Applications}"
 
 say() { printf '\033[1m==>\033[0m %s\n' "$1"; }
