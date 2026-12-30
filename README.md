@@ -7,7 +7,7 @@ $5.99: a lifetime license, updates included. [Download it](https://trypolaris.de
 [trypolaris.dev](https://trypolaris.dev).
 
 Polaris lives in your menu bar: system stats, fans, sound and cleanup in the **stat panel**, and your agenda, Lock In
-timer, notes, clipboard history and a place to put files down in the **island panel**. A **dashboard** has a page for every part of your Mac, and
+timer, notes, clipboard history and a place to put files down in the **island panel** (part of Pro). A **dashboard** has a page for every part of your Mac, and
 ten **widgets** put it all on your desktop.
 
 > **Warning: macOS will block Polaris until you allow it.** Polaris is signed with its own certificate, not an Apple
@@ -88,7 +88,7 @@ Polaris keeps the upkeep a Mac needs and the parts of your day you keep checking
 further with each of them.
 
 - **Open it in the middle of something else.** Freeing memory, cleaning up and fan curves
-  are one click away. So are your agenda, tasks, notes, focus timer, clipboard and the files you put down.
+  are one click away. With Pro, so are your agenda, tasks, notes, focus timer, clipboard and the files you put down.
 - **It stays in step with the apps you already use.** Tick a task and it's done in Reminders. Sticky notes sync with
   Apple Notes. Lock In keeps a count of how long you've stayed focused, and the glance in the menu bar already knows
   your next event, an overdue reminder, or the countdown.
@@ -98,7 +98,7 @@ further with each of them.
 
 - **Two panels, one icon.** Your Mac in the stat panel and your day in the island panel, both one click from wherever
   you are, with a dashboard and desktop widgets for when you want more.
-- **Free to use.** The island panel, system stats, sound and fan speeds cost nothing, for as long as you like.
+- **Free to use.** System stats, freeing up memory, sound and fan speeds cost nothing, for as long as you like.
   [Pro](#want-more-polaris-pro) adds the rest: free for 3 days, then $5.99 once.
 - **Light and native.** Polaris is a native app with a light and a dark look, following macOS or your choice. The
   System tab stays easy on the CPU while it's open, and updates install themselves.
@@ -133,10 +133,10 @@ Polaris › Settings › Privacy, and change them any time in System Settings �
 | **System Audio Recording** | Per-app volume and speakers in the Sound tab | Changes each app's volume and output. Nothing is recorded or saved; this is just what macOS calls the permission. |
 | **Administrator password** for the fan helper | Setting fan speeds | Installs a small helper once. It drives the fans only while Polaris runs; otherwise they're back to macOS. Uninstalling Polaris removes it. |
 | **Full Disk Access** | Clean, for the Trash, other apps' caches and removed apps' leftovers | Lets Clean look in folders macOS otherwise hides, and delete only what you pick. Without it, Clean still finds caches and logs. |
-| **Administrator password** for Free up memory | Free up memory in the System tab | macOS asks each time it runs. Polaris never sees or stores the password. |
+| **Administrator password** for Free up memory and Clamshell Mode | Freeing memory, and staying awake with the lid closed | macOS asks once. After that Polaris can run just those two commands without it. Polaris never sees or stores the password. |
 | **Notifications** | Updates | Tells you when a new version is ready. |
 
-**Clipboard** needs no permission. It keeps what you copy on this Mac only, in Polaris's own folder, and deletes it
+**Clipboard** needs no permission, and records nothing without Pro. It keeps what you copy on this Mac only, in Polaris's own folder, and deletes it
 after the time you pick in Settings › Island › Clipboard (24 hours unless you change it), or keeps it until you clear it. Passwords and other items
 that password managers mark as private are never saved. Clear empties it at any time.
 
@@ -149,6 +149,7 @@ Polaris has no accounts, ads or analytics, and doesn't send your events, reminde
 
 Polaris is free to use. Pro adds:
 
+- **The island panel:** your agenda and tasks, Lock In, notes, clipboard history and Hold Me, at the notch
 - **Clean:** caches, logs, the Trash and what deleted apps left behind
 - **The dashboard:** a page for every part of your Mac, and a map of your disk
 - **Fan control:** presets, or a curve of your own
@@ -157,7 +158,7 @@ Polaris is free to use. Pro adds:
 - **Ten desktop widgets:** your vitals, agenda, month, Lock In, fans and Clean Up
 
 When you first open Polaris, pick the free version or 3 days of Pro (once per Mac; you can also start it later in Settings).
-After the trial, Polaris goes back to the free version. To keep Pro, choose **Purchase License**, in the stat panel or in
+After the trial, Polaris goes back to the free version. Notes you wrote stay yours: read them, copy them or sync them to Apple Notes in Settings › Island. To keep Pro, choose **Purchase License**, in the stat panel or in
 Settings › Polaris Pro: **$5.99 (plus tax where it applies) for a lifetime license, updates included**, with no subscription.
 Checkout is by Stripe, in your browser; your key shows on the page after paying. Enter it in Settings › Polaris Pro.
 
